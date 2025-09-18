@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!-- This is a placeholder for the Haar cascade file -->
+<!-- To get the actual file: -->
+<!-- 1. Download from OpenCV GitHub repository -->
+<!-- 2. Or use: wget https://raw.githubusercontent.com/opencv/opencv/master/data/haarcascades/haarcascade_frontalface_default.xml -->
+<!-- 3. Place this file in the same directory as your Python scripts -->
+
+<!-- Haar Cascade Classifier for Frontal Face Detection -->
+<!-- This XML file contains the trained cascade classifier data -->
+<!-- Size: ~900KB when downloaded -->
+
+<!-- INSTRUCTIONS TO GET THE REAL FILE:
+
+1. Visit: https://github.com/opencv/opencv/tree/master/data/haarcascades
+2. Download: haarcascade_frontalface_default.xml
+3. Place in your project root directory
+
+OR use command line:
+curl -o haarcascade_frontalface_default.xml https://raw.githubusercontent.com/opencv/opencv/master/data/haarcascades/haarcascade_frontalface_default.xml
+
+This file is essential for face detection in OpenCV.
+Without it, the face recognition system cannot detect faces.
+-->

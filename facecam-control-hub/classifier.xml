@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<!-- This is a placeholder for the trained face recognition model -->
+<!-- This file will be created automatically when you train the model -->
+<!-- using the train.py script -->
+
+<!-- INSTRUCTIONS TO CREATE THIS FILE:
+
+1. Run the training application:
+   python train.py
+
+2. Add students using the GUI
+3. Capture face samples for each student
+4. Click "Train Recognition Model"
+5. The classifier.xml file will be created automatically
+
+This file contains the trained LBPH (Local Binary Patterns Histograms)
+face recognition model that can identify trained individuals.
+
+The file size will vary based on the number of trained faces,
+typically ranging from a few KB to several MB.
+-->
+
+<!-- PLACEHOLDER - Replace with actual trained model -->
+<opencv_storage>
+  <trained_faces type_id="opencv-ml-lbph">
+    <!-- This will be populated after training -->
+  </trained_faces>
+</opencv_storage>
